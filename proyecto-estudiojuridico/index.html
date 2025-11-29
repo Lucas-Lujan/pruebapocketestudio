@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Estudio Jurídico</title>
+</head>
+<body>
+  <h1>Estudio Jurídico Luján & Asociados</h1>
+  
+  <form>
+    <input id="nombre" type="text" placeholder="Introduzca su Nombre" required /> <!-- se debe ingresar el nombre del cliente obligatoriamente -->
+    <input id="telefono" type="text" placeholder="Introduzca su Teléfono" required /> <!-- se debe ingresar el teléfono del cliente obligatoriamente -->
+    <select id="rama">
+      <option value="">Seleccionar rama</option>
+      <option value="civil">Civil</option>
+      <option value="laboral">Laboral</option>
+      <option value="penal">Penal</option>
+    </select>
+
+    <button type="button" onclick="guardar()">Guardar</button> <!-- al hacer clic en el botón se ejecuta la función guardar() que esta en javascript, básicamente html le dice a javascript que active la función guardar al hacer click en el botón-->
+  </form>
+  <script src="src/pocketbase.umd.js"></script>  <!-- se importa la librería pocketbase desde esta carpeta para poder usar sus funcionalidades en el proyecto -->
+  <script src="src/main.js"></script> 
+</body>
+</html>
